@@ -26,4 +26,4 @@ I’m an Intermediate LAN Administrator with the Indiana Office of Technology, s
 
 ## Current Lab $ Learning Initiatives 🧪
 
-##Script Repositories 📜
+## Script Repositories 📜
