@@ -6,7 +6,7 @@ I’m an Intermediate LAN Administrator with the Indiana Office of Technology, s
 - LinkedIn: https://www.linkedin.com/in/canterad/
 - Email: andrew.canter.5@gmail.com
 
-## Tools and Languages
+## Tools and Languages 🛠️
 
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/powershell/powershell-original.svg" height="50" width="50"/>
@@ -14,3 +14,16 @@ I’m an Intermediate LAN Administrator with the Indiana Office of Technology, s
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg" height="50" width="50"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="50" width="50"/>
 </p>
+
+## Learning 💡
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg" height="50" width="50"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" height="50" width="50"/>
+</p>
+
+## Projects 🚀
+
+## Current Lab $ Learning Initiatives 🧪
+
+##Script Repositories 📜
