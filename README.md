@@ -1,16 +1,13 @@
-## Hi there 👋
+## Hi, my name is Andrew Canter 👋
 
-<!--
-**AndrewDylan/AndrewDylan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m an Intermediate LAN Administrator with the Indiana Office of Technology, supporting agencies across the Indiana Government Center. I manage device deployment, imaging, software provisioning, and lifecycle processes to ensure secure, reliable technology for state operations. I collaborate with support teams, handle break/fix and warranty work, maintain inventory accuracy, and keep critical equipment ready for rapid use. My focus is delivering efficient, dependable IT services that help state employees stay productive and connected.
 
-Here are some ideas to get you started:
+- Location: Indianapolis, Indiana
+- LinkedIn: https://www.linkedin.com/in/canterad/
+- Email: andrew.canter.5@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tools and Languages
+
+<p>
+  
+</p>
