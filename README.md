@@ -25,7 +25,7 @@ I’m an Intermediate LAN Administrator with the Indiana Office of Technology, s
 </p>
 
 ## Projects 🚀
-### 🧰 Desktop Support ToolBox - https://github.com/AndrewDylan/DesktopToolBox
+### 🧰 Desktop Support ToolBox: https://github.com/AndrewDylan/DesktopToolBox
 A Python-based desktop application that packages everyday PowerShell and CMD administration scripts into a clean, unified GUI.
   - **Tech-Stack:** Python 3, PyQt6, PyInstaller, PowerShell, Windows Command Prompt
   - **Key-Features:**
@@ -35,3 +35,4 @@ A Python-based desktop application that packages everyday PowerShell and CMD adm
 ## Current Lab & Learning Initiatives 🧪
 
 ## Script Repositories 📜
+### Script repository for simple snippets: https://github.com/AndrewDylan/script_repo
