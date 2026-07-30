@@ -30,7 +30,7 @@ A Python-based desktop application that packages everyday PowerShell and CMD adm
   - **Tech-Stack:** Python 3, PyQt6, PyInstaller, PowerShell, Windows Command Prompt
   - **Key-Features:**
     - **Active Directory Management:** Simplifies and accelerates routine updates to AD computer objects.
-    - **
+    - **Remote Troubleshooting:** Buit-in network and system diagnostics tools for remote endpoint support.
 
 ## Current Lab $ Learning Initiatives 🧪
 
