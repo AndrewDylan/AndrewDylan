@@ -32,6 +32,6 @@ A Python-based desktop application that packages everyday PowerShell and CMD adm
     - **Active Directory Management:** Simplifies and accelerates routine updates to AD computer objects.
     - **Remote Troubleshooting:** Buit-in network and system diagnostics tools for remote endpoint support.
 
-## Current Lab $ Learning Initiatives 🧪
+## Current Lab & Learning Initiatives 🧪
 
 ## Script Repositories 📜
